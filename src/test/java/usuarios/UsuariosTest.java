@@ -10,12 +10,13 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class UsuariosTest {
 
     @Test
-    void consultarListaUsuarios() {
+    void consultarUsuarios() {
 
-        SuiteResult resultado = Runner.path("src/test/java/usuarios/usuarios.feature")
+        SuiteResult resultado = Runner
+                .path("src/test/java/usuarios/usuarios.feature")
                 .parallel(1);
 
         assertTrue(resultado.isPassed(),
-                "La prueba de consulta de usuarios fallo");
+                "La prueba de usuarios fallo");
     }
 }

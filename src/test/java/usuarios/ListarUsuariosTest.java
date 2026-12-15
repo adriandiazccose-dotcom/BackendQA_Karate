@@ -1,12 +1,22 @@
 
 package usuarios;
 
-import com.intuit.karate.junit5.Karate;
+import io.karatelabs.core.Runner;
+import io.karatelabs.core.SuiteResult;
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class ListarUsuariosTest {
 
-    @Karate.Test
-    Karate consultarListaUsuarios() {
-        return Karate.run("listar-usuarios").relativeTo(getClass());
+    @Test
+    void consultarListaUsuarios() {
+
+        SuiteResult resultado = Runner
+                .path("src/test/java/usuarios/listar-usuarios.feature")
+                .parallel(1);
+
+        assertTrue(resultado.isPassed(),
+                "La prueba de consulta de usuarios fallo");
     }
 }

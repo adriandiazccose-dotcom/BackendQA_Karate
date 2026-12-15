@@ -21,7 +21,7 @@ Feature: Pruebas de API de usuarios ServeRest
         "administrador": "true"
       }
       """
-    * def usuarioSchema = read('classpath:usuario-schema.json')
+* def usuarioSchema = read('classpath:usuarios/usuario-schema.json')
     * match usuario == usuarioSchema
     Given path 'usuarios'
     And request usuario
