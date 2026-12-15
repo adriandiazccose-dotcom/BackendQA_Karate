@@ -13,10 +13,10 @@ class ListarUsuariosTest {
     void consultarListaUsuarios() {
 
         SuiteResult resultado = Runner
-                .path("src/test/java/usuarios/listar-usuarios.feature")
+                .path("src/test/java/usuarios/list-usuarios.feature")
                 .parallel(1);
 
         assertTrue(resultado.isPassed(),
-                "La prueba de consulta de usuarios fallo");
+                "La prueba de consulta de usuarios falló");
     }
 }
