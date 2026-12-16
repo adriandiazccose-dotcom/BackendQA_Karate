@@ -3,12 +3,14 @@ Feature: Pruebas de API de usuarios ServeRest
 
   Background:
     * url 'https://serverest.dev'
+    * def usuarioSchema = read('classpath:usuarios/usuario-schema.json')
 
   Scenario: Consultar la lista de usuarios
     Given path 'usuarios'
     When method GET
     Then status 200
     And match response.usuarios == '#[]'
+    And match each response.usuarios contains usuarioSchema
 
   Scenario: Registrar, consultar, actualizar y eliminar un usuario
     * def email = 'qa_' + java.util.UUID.randomUUID() + '@test.com'
@@ -21,8 +23,9 @@ Feature: Pruebas de API de usuarios ServeRest
         "administrador": "true"
       }
       """
-    * def usuarioSchema = read('classpath:usuarios/usuario-schema.json')
+
     * match usuario == usuarioSchema
+
     Given path 'usuarios'
     And request usuario
     When method POST
@@ -89,6 +92,7 @@ Feature: Pruebas de API de usuarios ServeRest
     Then status 400
     And match response.message == 'Este email já está sendo usado'
 
+    # Limpiar usuario creado
     Given path 'usuarios', idUsuario
     When method DELETE
     Then status 200
