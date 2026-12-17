@@ -9,10 +9,11 @@ Se verifican las operaciones principales para la gestión de usuarios, validando
 
 ## 2. Tecnologías utilizadas
 
-- Java 25
+- Java 25 (JDK instalado)
+- Compatibilidad de compilación: Java 21
 - Maven
 - Karate DSL 2.1.4
-- JUnit 5
+- JUnit Jupiter 5.10.1
 - IntelliJ IDEA
 
 ## 3. API utilizada
@@ -64,17 +65,21 @@ mvn test
 
 ## 7. Resultados
 
-La ejecución de las pruebas automatizadas finalizó correctamente mediante Maven.
+La ejecución de las pruebas automatizadas mediante Karate DSL finalizó correctamente.
 
 **Resultados obtenidos:**
 
-- Pruebas ejecutadas por Maven: 3
-- Pruebas fallidas: 0
-- Errores: 0
-- Pruebas omitidas: 0
-- Estado final: BUILD SUCCESS
+- Features ejecutados: 1
+- Features aprobados: 1
+- Escenarios ejecutados: 4
+- Escenarios aprobados: 4
+- Escenarios fallidos: 0
+- Escenarios omitidos: 0
+- Porcentaje de aprobación: 100 %
+- Duración total: 6.475 segundos
+- Estado final: PASSED
 
-Las pruebas se ejecutaron correctamente y no presentaron errores.
+Todas las pruebas implementadas se ejecutaron satisfactoriamente, incluyendo las operaciones de consulta, registro, actualización y eliminación de usuarios, así como las validaciones de correo duplicado y correo obligatorio.
 
 
 
@@ -92,3 +97,5 @@ target/karate-reports/karate-summary.html
 ## 9. Autor
 
 Proyecto desarrollado como parte del reto técnico de Backend QA.
+
+
