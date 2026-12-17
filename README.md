@@ -66,7 +66,7 @@ mvn test
 
 La ejecución de las pruebas automatizadas finalizó correctamente mediante Maven.
 
-Resultados obtenidos:
+**Resultados obtenidos:**
 
 - Pruebas ejecutadas por Maven: 3
 - Pruebas fallidas: 0
@@ -74,7 +74,10 @@ Resultados obtenidos:
 - Pruebas omitidas: 0
 - Estado final: BUILD SUCCESS
 
-Karate también genera reportes HTML que permiten revisar los resultados de los escenarios ejecutados.
+Las pruebas se ejecutaron correctamente y no presentaron errores.
+
+
+
 
 ## 8. Reportes
 
