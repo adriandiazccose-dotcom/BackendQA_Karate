@@ -64,11 +64,17 @@ mvn test
 
 ## 7. Resultados
 
-Las pruebas ejecutadas hasta el momento finalizaron correctamente:
+La ejecución de las pruebas automatizadas finalizó correctamente mediante Maven.
 
-- Escenarios aprobados: 4
-- Escenarios fallidos: 0
+Resultados obtenidos:
+
+- Pruebas ejecutadas por Maven: 3
+- Pruebas fallidas: 0
 - Errores: 0
+- Pruebas omitidas: 0
+- Estado final: BUILD SUCCESS
+
+Karate también genera reportes HTML que permiten revisar los resultados de los escenarios ejecutados.
 
 ## 8. Reportes
 
